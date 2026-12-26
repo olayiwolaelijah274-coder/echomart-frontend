@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile - EchoMart</title>
+
+    <link rel="stylesheet" href="mart.css">
+</head>
+
+<body>
+
+    <!-- PROFILE HEADER -->
+    <header class="profile-header">
+
+        <div class="profile-header-top">
+
+            <a href="mart.html" class="profile-back">←</a>
+
+            <h1>Profile</h1>
+
+            <div class="profile-header-spacer"></div>
+
+        </div>
+
+    </header>
+
+
+    <!-- PROFILE CONTENT -->
+    <main class="profile-container">
+
+        <!-- USER PROFILE -->
+        <section class="profile-card">
+
+            <div class="profile-avatar">
+                C
+            </div>
+
+            <div class="profile-user-info">
+
+                <h2>Chuka</h2>
+
+                <p>EchoMart Seller</p>
+
+                <span>📍 Lagos, Nigeria</span>
+
+            </div>
+
+            <button
+                class="edit-profile-button"
+                id="editProfileButton"
+            >
+                Edit
+            </button>
+
+        </section>
+
+
+        <!-- SELLER SUMMARY -->
+        <section class="profile-stats">
+
+            <div class="profile-stat">
+
+                <strong>0</strong>
+
+                <span>Listings</span>
+
+            </div>
+
+
+            <div class="profile-stat">
+
+                <strong>0</strong>
+
+                <span>Sold</span>
+
+            </div>
+
+
+            <div class="profile-stat">
+
+                <strong>0</strong>
+
+                <span>Saved</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MY LISTINGS -->
+        <section class="profile-section">
+
+            <div class="profile-section-heading">
+
+                <h2>My Listings</h2>
+
+                <a href="sell.html">+ Add Product</a>
+
+            </div>
+
+            <div class="empty-listings">
+
+                <div class="empty-icon">
+                    +
+                </div>
+
+                <h3>No listings yet</h3>
+
+                <p>
+                    Products you post on EchoMart will appear here.
+                </p>
+
+                <a href="sell.html" class="start-selling-button">
+                    Start Selling
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCOUNT -->
+        <section class="profile-section">
+
+            <h2 class="profile-menu-title">
+                Account
+            </h2>
+
+
+            <button
+                class="profile-menu-item"
+                id="editAccountButton"
+            >
+
+                <span class="profile-menu-icon">
+                    ✎
+                </span>
+
+                <span class="profile-menu-text">
+                    <strong>Edit Profile</strong>
+                    <small>Update your personal information</small>
+                </span>
+
+                <span class="profile-menu-arrow">
+                    ›
+                </span>
+
+            </button>
+
+
+            <button
+                class="profile-menu-item"
+                id="settingsButton"
+            >
+
+                <span class="profile-menu-icon">
+                    ⚙
+                </span>
+
+                <span class="profile-menu-text">
+                    <strong>Account Settings</strong>
+                    <small>Manage your EchoMart account</small>
+                </span>
+
+                <span class="profile-menu-arrow">
+                    ›
+                </span>
+
+            </button>
+
+        </section>
+
+
+        <!-- SUPPORT -->
+        <section class="profile-section">
+
+            <h2 class="profile-menu-title">
+                Support
+            </h2>
+
+
+            <button
+                class="profile-menu-item"
+                id="helpButton"
+            >
+
+                <span class="profile-menu-icon">
+                    ?
+                </span>
+
+                <span class="profile-menu-text">
+                    <strong>Help & Support</strong>
+                    <small>Get help with EchoMart</small>
+                </span>
+
+                <span class="profile-menu-arrow">
+                    ›
+                </span>
+
+            </button>
+
+
+            <button
+                class="profile-menu-item"
+                id="logoutButton"
+            >
+
+                <span class="profile-menu-icon logout-icon">
+                    ↪
+                </span>
+
+                <span class="profile-menu-text">
+                    <strong>Logout</strong>
+                    <small>Sign out of your account</small>
+                </span>
+
+                <span class="profile-menu-arrow">
+                    ›
+                </span>
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+
+        <a href="mart.html" class="nav-item">
+
+            <span class="nav-icon">⌂</span>
+
+            <span>Home</span>
+
+        </a>
+
+
+        <a href="browse.html" class="nav-item">
+
+            <span class="nav-icon">⌕</span>
+
+            <span>Browse</span>
+
+        </a>
+
+
+        <a href="sell.html" class="nav-item">
+
+            <span class="nav-icon">＋</span>
+
+            <span>Sell</span>
+
+        </a>
+
+
+        <a href="profile.html" class="nav-item active">
+
+            <span class="nav-icon">○</span>
+
+            <span>Profile</span>
+
+        </a>
+
+    </nav>
+
+
+    <script src="auth-guard.js"></script>
+    <script src="profile.js"></script>
+
+</body>
+</html>

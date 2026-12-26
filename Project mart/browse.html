@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Products - EchoMart</title>
+
+    <link rel="stylesheet" href="mart.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="browse-header">
+
+        <div class="browse-header-top">
+
+            <div>
+                <h1>Browse</h1>
+                <p>Find products from sellers around you</p>
+            </div>
+
+            <a href="sell.html" class="browse-sell-button">
+                + Sell
+            </a>
+
+        </div>
+
+        <!-- SEARCH -->
+        <div class="browse-search">
+
+            <span class="browse-search-icon">⌕</span>
+
+            <input
+                type="text"
+                id="browseSearch"
+                placeholder="Search products, brands, sellers..."
+            >
+
+        </div>
+
+    </header>
+
+
+    <main class="browse-container">
+
+        <!-- CATEGORIES -->
+        <section class="browse-category-section">
+
+            <div class="browse-section-title">
+                <h2>Categories</h2>
+            </div>
+
+            <div class="browse-categories">
+
+                <button class="browse-category active" data-category="All">
+                    All
+                </button>
+
+                <button class="browse-category" data-category="Gadgets">
+                    Gadgets
+                </button>
+
+                <button class="browse-category" data-category="Fashion">
+                    Fashion
+                </button>
+
+                <button class="browse-category" data-category="Home">
+                    Home
+                </button>
+
+                <button class="browse-category" data-category="Food">
+                    Food
+                </button>
+
+                <button class="browse-category" data-category="Vehicles">
+                    Vehicles
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTS HEADER -->
+        <section class="browse-products-section">
+
+            <div class="browse-products-heading">
+
+                <div>
+                    <h2>All Products</h2>
+                    <p id="productCount">8 products available</p>
+                </div>
+
+                <select id="sortProducts" class="sort-select">
+
+                    <option value="default">
+                        Sort
+                    </option>
+
+                    <option value="low">
+                        Price: Low to High
+                    </option>
+
+                    <option value="high">
+                        Price: High to Low
+                    </option>
+
+                    <option value="newest">
+                        Newest
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="browse-product-grid" id="browseProductGrid">
+
+
+                <!-- PRODUCT 1 -->
+
+                <article
+                    class="browse-product-card"
+                    data-category="Fashion"
+                    data-price="42500"
+                    data-name="Nike Airforce 1 Sneakers"
+                >
+
+                    <a href="product.html" class="browse-product-link">
+
+                        <div class="browse-product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+                                alt="Nike Airforce Sneakers"
+                            >
+
+                        </div>
+
+                        <div class="browse-product-info">
+
+                            <h3>Nike Airforce 1 Sneakers</h3>
+
+                            <p class="browse-price">
+                                ₦42,500
+                            </p>
+
+                            <p class="browse-location">
+                                ⌖ Surulere, Lagos
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                    <button
+                        class="browse-contact-button"
+                        data-phone="2348012345678"
+                    >
+                        Contact Seller
+                    </button>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+
+                <article
+                    class="browse-product-card"
+                    data-category="Gadgets"
+                    data-price="350000"
+                    data-name="iPhone 13 128GB"
+                >
+
+                    <a href="product.html" class="browse-product-link">
+
+                        <div class="browse-product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1591337676887-a217a6970a8a?auto=format&fit=crop&w=600&q=80"
+                                alt="iPhone 13"
+                            >
+
+                        </div>
+
+                        <div class="browse-product-info">
+
+                            <h3>iPhone 13 — 128GB</h3>
+
+                            <p class="browse-price">
+                                ₦350,000
+                            </p>
+
+                            <p class="browse-location">
+                                ⌖ Lekki, Lagos
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                    <button
+                        class="browse-contact-button"
+                        data-phone="2348098765432"
+                    >
+                        Contact Seller
+                    </button>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+
+                <article
+                    class="browse-product-card"
+                    data-category="Home"
+                    data-price="18200"
+                    data-name="Standing Fan 16 inch"
+                >
+
+                    <a href="product.html" class="browse-product-link">
+
+                        <div class="browse-product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1599408512111-437bc4e91b9d?auto=format&fit=crop&w=600&q=80"
+                                alt="Standing Fan"
+                            >
+
+                        </div>
+
+                        <div class="browse-product-info">
+
+                            <h3>Standing Fan — 16 inch</h3>
+
+                            <p class="browse-price">
+                                ₦18,200
+                            </p>
+
+                            <p class="browse-location">
+                                ⌖ Yaba, Lagos
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                    <button
+                        class="browse-contact-button"
+                        data-phone="2348034567890"
+                    >
+                        Contact Seller
+                    </button>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+
+                <article
+                    class="browse-product-card"
+                    data-category="Fashion"
+                    data-price="12000"
+                    data-name="Ankara Fabric 5 Yards"
+                >
+
+                    <a href="product.html" class="browse-product-link">
+
+                        <div class="browse-product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=600&q=80"
+                                alt="Ankara Fabric"
+                            >
+
+                        </div>
+
+                        <div class="browse-product-info">
+
+                            <h3>Ankara Fabric — 5 Yards</h3>
+
+                            <p class="browse-price">
+                                ₦12,000
+                            </p>
+
+                            <p class="browse-location">
+                                ⌖ Ikeja, Lagos
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                    <button
+                        class="browse-contact-button"
+                        data-phone="2348123456789"
+                    >
+                        Contact Seller
+                    </button>
+
+                </article>
+
+
+                <!-- PRODUCT 5 -->
+
+                <article
+                    class="browse-product-card"
+                    data-category="Gadgets"
+                    data-price="185000"
+                    data-name="Samsung Galaxy A54"
+                >
+
+                    <a href="product.html" class="browse-product-link">
+
+                        <div class="browse-product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=600&q=80"
+                                alt="Samsung Galaxy Phone"
+                            >
+
+                        </div>
+
+                        <div class="browse-product-info">
+
+                            <h3>Samsung Galaxy A54</h3>
+
+                            <p class="browse-price">
+                                ₦185,000
+                            </p>
+
+                            <p class="browse-location">
+                                ⌖ Ikeja, Lagos
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                    <button
+                        class="browse-contact-button"
+                        data-phone="2348055555555"
+                    >
+                        Contact Seller
+                    </button>
+
+                </article>
+
+
+                <!-- PRODUCT 6 -->
+
+                <article
+                    class="browse-product-card"
+                    data-category="Home"
+                    data-price="75000"
+                    data-name="Modern Blender"
+                >
+
+                    <a href="product.html" class="browse-product-link">
+
+                        <div class="browse-product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=600&q=80"
+                                alt="Kitchen Blender"
+                            >
+
+                        </div>
+
+                        <div class="browse-product-info">
+
+                            <h3>Modern Kitchen Blender</h3>
+
+                            <p class="browse-price">
+                                ₦75,000
+                            </p>
+
+                            <p class="browse-location">
+                                ⌖ Surulere, Lagos
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                    <button
+                        class="browse-contact-button"
+                        data-phone="2348066666666"
+                    >
+                        Contact Seller
+                    </button>
+
+                </article>
+
+
+                <!-- PRODUCT 7 -->
+
+                <article
+                    class="browse-product-card"
+                    data-category="Vehicles"
+                    data-price="4500000"
+                    data-name="Toyota Corolla 2012"
+                >
+
+                    <a href="product.html" class="browse-product-link">
+
+                        <div class="browse-product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1623869675781-80aa31012a5a?auto=format&fit=crop&w=600&q=80"
+                                alt="Toyota Corolla"
+                            >
+
+                        </div>
+
+                        <div class="browse-product-info">
+
+                            <h3>Toyota Corolla 2012</h3>
+
+                            <p class="browse-price">
+                                ₦4,500,000
+                            </p>
+
+                            <p class="browse-location">
+                                ⌖ Lekki, Lagos
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                    <button
+                        class="browse-contact-button"
+                        data-phone="2348077777777"
+                    >
+                        Contact Seller
+                    </button>
+
+                </article>
+
+
+                <!-- PRODUCT 8 -->
+
+                <article
+                    class="browse-product-card"
+                    data-category="Food"
+                    data-price="42000"
+                    data-name="Premium Rice 50kg"
+                >
+
+                    <a href="product.html" class="browse-product-link">
+
+                        <div class="browse-product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=600&q=80"
+                                alt="Bag of Rice"
+                            >
+
+                        </div>
+
+                        <div class="browse-product-info">
+
+                            <h3>Premium Rice — 50kg</h3>
+
+                            <p class="browse-price">
+                                ₦42,000
+                            </p>
+
+                            <p class="browse-location">
+                                ⌖ Mushin, Lagos
+                            </p>
+
+                        </div>
+
+                    </a>
+
+                    <button
+                        class="browse-contact-button"
+                        data-phone="2348088888888"
+                    >
+                        Contact Seller
+                    </button>
+
+                </article>
+
+            </div>
+
+
+            <!-- NO RESULTS -->
+
+            <div
+                id="noResults"
+                class="no-results"
+                style="display: none;"
+            >
+
+                <div class="no-results-icon">
+                    🔎
+                </div>
+
+                <h3>No products found</h3>
+
+                <p>
+                    Try another search or choose a different category.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- BOTTOM NAV -->
+
+    <nav class="bottom-nav">
+
+        <a href="mart.html" class="nav-item">
+
+            <span class="nav-icon">⌂</span>
+
+            <span>Home</span>
+
+        </a>
+
+
+        <a href="browse.html" class="nav-item active">
+
+            <span class="nav-icon">◉</span>
+
+            <span>Browse</span>
+
+        </a>
+
+
+        <a href="sell.html" class="nav-item">
+
+            <span class="nav-icon">＋</span>
+
+            <span>Sell</span>
+
+        </a>
+
+
+        <a href="profile.html" class="nav-item">
+
+            <span class="nav-icon">●</span>
+
+            <span>Profile</span>
+
+        </a>
+
+    </nav>
+
+
+    <script src="auth-guard.js"></script>
+    <script src="browse.js"></script>
+
+</body>
+</html>

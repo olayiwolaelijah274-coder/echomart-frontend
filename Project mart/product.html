@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details - EchoMart</title>
+
+    <link rel="stylesheet" href="mart.css">
+</head>
+
+<body>
+
+    <!-- TOP HEADER -->
+
+    <header class="product-header">
+
+        <a href="browse.html" class="product-back">
+            ←
+        </a>
+
+        <div class="product-brand">
+            EchoMart
+        </div>
+
+        <a href="sell.html" class="product-sell">
+            + Sell
+        </a>
+
+    </header>
+
+
+    <main class="product-page">
+
+        <!-- PRODUCT IMAGE -->
+
+        <section class="product-main-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80"
+                alt="Nike Airforce 1 Sneakers"
+            >
+
+        </section>
+
+
+        <!-- PRODUCT INFORMATION -->
+
+        <section class="product-details">
+
+            <div class="product-category-label">
+                FASHION
+            </div>
+
+            <h1>
+                Nike Airforce 1 Sneakers
+            </h1>
+
+            <div class="product-price">
+                ₦42,500
+            </div>
+
+            <div class="product-location">
+                📍 Surulere, Lagos
+            </div>
+
+
+            <!-- DIVIDER -->
+
+            <div class="product-divider"></div>
+
+
+            <!-- DESCRIPTION -->
+
+            <div class="product-info-section">
+
+                <h2>Description</h2>
+
+                <p>
+                    Brand new Nike Airforce 1 sneakers.
+                    Comfortable, stylish and suitable for
+                    everyday wear.
+                </p>
+
+            </div>
+
+
+            <!-- SELLER -->
+
+            <div class="product-info-section">
+
+                <h2>Seller</h2>
+
+                <div class="seller-box">
+
+                    <div class="seller-avatar">
+                        E
+                    </div>
+
+                    <div class="seller-details">
+
+                        <strong>
+                            Elijah Gadgets
+                        </strong>
+
+                        <span>
+                            Seller in Surulere, Lagos
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- WHATSAPP -->
+
+            <div class="product-contact-section">
+
+                <h2>
+                    Interested in this product?
+                </h2>
+
+                <p>
+                    Contact the seller directly on WhatsApp
+                    to ask questions or make an order.
+                </p>
+
+                <button
+                    id="whatsappButton"
+                    class="whatsapp-button"
+                    data-phone="2348012345678"
+                >
+                    Contact Seller on WhatsApp
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- BOTTOM NAVIGATION -->
+
+    <nav class="bottom-nav">
+
+        <a href="mart.html" class="nav-item">
+
+            <span class="nav-icon">⌂</span>
+
+            <span>Home</span>
+
+        </a>
+
+
+        <a href="browse.html" class="nav-item active">
+
+            <span class="nav-icon">◉</span>
+
+            <span>Browse</span>
+
+        </a>
+
+
+        <a href="sell.html" class="nav-item">
+
+            <span class="nav-icon">＋</span>
+
+            <span>Sell</span>
+
+        </a>
+
+
+        <a href="profile.html" class="nav-item">
+
+            <span class="nav-icon">●</span>
+
+            <span>Profile</span>
+
+        </a>
+
+    </nav>
+
+
+    <script src="auth-guard.js"></script>
+    <script src="product.js"></script>
+
+</body>
+</html>

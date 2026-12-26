@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sell on EchoMart</title>
+
+    <link rel="stylesheet" href="mart.css">
+</head>
+
+<body>
+
+    <!-- SELL HEADER -->
+    <header class="sell-page-header">
+
+        <div class="sell-header-top">
+            <a href="mart.html" class="sell-back">←</a>
+
+            <div class="sell-page-brand">
+                EchoMart
+            </div>
+
+            <div class="sell-header-spacer"></div>
+        </div>
+
+        <div class="sell-heading">
+            <h1>Sell on EchoMart</h1>
+            <p>List your product and connect with buyers around you.</p>
+        </div>
+
+    </header>
+
+
+    <!-- SELL FORM -->
+    <main class="sell-container">
+
+        <div id="sellAuthNotice" class="sell-section" style="text-align: center;" hidden>
+            <p>Checking your seller session...</p>
+        </div>
+
+        <form id="sellForm" hidden>
+
+            <!-- PRODUCT IMAGE -->
+            <section class="sell-section">
+
+                <div class="sell-section-heading">
+                    <h2>Product Photos</h2>
+                    <span>Required</span>
+                </div>
+
+                <label for="productImage" class="image-upload-box">
+
+                    <div class="upload-icon">+</div>
+
+                    <strong>Add Product Photo</strong>
+
+                    <small>
+                        Upload a clear photo of your product
+                    </small>
+
+                    <input
+                        type="file"
+                        id="productImage"
+                        accept="image/*"
+                    >
+
+                </label>
+
+                <div id="imagePreview" class="image-preview"></div>
+
+            </section>
+
+
+            <!-- PRODUCT INFORMATION -->
+            <section class="sell-section">
+
+                <div class="sell-section-heading">
+                    <h2>Product Information</h2>
+                </div>
+
+
+                <!-- PRODUCT NAME -->
+                <div class="form-group">
+
+                    <label for="productName">
+                        Product Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="productName"
+                        placeholder="e.g. iPhone 13"
+                    >
+
+                </div>
+
+
+                <!-- CATEGORY -->
+                <div class="form-group">
+
+                    <label for="productCategory">
+                        Category
+                    </label>
+
+                    <select id="productCategory">
+
+                        <option value="">
+                            Select a category
+                        </option>
+
+                        <option value="Gadgets">
+                            Gadgets
+                        </option>
+
+                        <option value="Fashion">
+                            Fashion
+                        </option>
+
+                        <option value="Home">
+                            Home
+                        </option>
+
+                        <option value="Food">
+                            Food
+                        </option>
+
+                        <option value="Vehicles">
+                            Vehicles
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- PRICE -->
+                <div class="form-group">
+
+                    <label for="productPrice">
+                        Price
+                    </label>
+
+                    <div class="price-input">
+
+                        <span>₦</span>
+
+                        <input
+                            type="number"
+                            id="productPrice"
+                            placeholder="Enter price"
+                            min="0"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- LOCATION -->
+                <div class="form-group">
+
+                    <label for="productLocation">
+                        Location
+                    </label>
+
+                    <input
+                        type="text"
+                        id="productLocation"
+                        placeholder="e.g. Lekki, Lagos"
+                    >
+
+                </div>
+
+
+                <!-- DESCRIPTION -->
+                <div class="form-group">
+
+                    <label for="productDescription">
+                        Description
+                    </label>
+
+                    <textarea
+                        id="productDescription"
+                        rows="5"
+                        placeholder="Tell buyers about your product..."
+                    ></textarea>
+
+                </div>
+
+            </section>
+
+
+            <!-- SELLER INFORMATION -->
+            <section class="sell-section">
+
+                <div class="sell-section-heading">
+
+                    <div>
+                        <h2>Seller Information</h2>
+
+                        <p>
+                            Buyers will use this information to contact you.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- SELLER NAME -->
+                <div class="form-group">
+
+                    <label for="sellerName">
+                        Seller Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="sellerName"
+                        placeholder="Your name or business name"
+                    >
+
+                </div>
+
+
+                <!-- WHATSAPP -->
+                <div class="form-group">
+
+                    <label for="sellerWhatsApp">
+                        WhatsApp Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="sellerWhatsApp"
+                        placeholder="e.g. 08012345678"
+                    >
+
+                    <small class="input-help">
+                        Buyers will contact you through WhatsApp.
+                    </small>
+
+                </div>
+
+            </section>
+
+
+            <!-- SUBMIT -->
+            <section class="sell-submit-section">
+
+                <button
+                    type="submit"
+                    class="post-product-button"
+                    id="postProductButton"
+                >
+                    Post Product
+                </button>
+
+                <p>
+                    Your product will be visible to buyers on EchoMart.
+                </p>
+
+            </section>
+
+        </form>
+
+    </main>
+
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+
+        <a href="mart.html" class="nav-item">
+
+            <span class="nav-icon">⌂</span>
+
+            <span>Home</span>
+
+        </a>
+
+
+        <a href="browse.html" class="nav-item">
+
+            <span class="nav-icon">⌕</span>
+
+            <span>Browse</span>
+
+        </a>
+
+
+        <a href="sell.html" class="nav-item active">
+
+            <span class="nav-icon">＋</span>
+
+            <span>Sell</span>
+
+        </a>
+
+
+        <a href="profile.html" class="nav-item">
+
+            <span class="nav-icon">○</span>
+
+            <span>Profile</span>
+
+        </a>
+
+    </nav>
+
+
+    <script src="auth-guard.js"></script>
+    <script src="sell.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - EchoMart</title>
+    <link rel="stylesheet" href="mart.css">
+</head>
+<body class="auth-body">
+    <main class="auth-card">
+        <h2>Welcome Back</h2>
+        <p>Login to your seller account</p>
+
+        <form id="loginForm" class="auth-form" novalidate>
+            <div class="auth-field">
+                <label class="auth-label" for="loginEmail">Email Address</label>
+                <input id="loginEmail" name="email" type="email" placeholder="Email - e.g chuka@gmail.com" autocomplete="username" spellcheck="false" enterkeyhint="next" required>
+            </div>
+
+            <div class="auth-field">
+                <label class="auth-label" for="loginPassword">Password</label>
+                <div class="password-wrapper">
+                    <input id="loginPassword" name="password" type="password" placeholder="Password" autocomplete="current-password" enterkeyhint="done" required>
+                    <button type="button" class="toggle-password" data-target="loginPassword" aria-label="Show password" aria-pressed="false">Show</button>
+                </div>
+            </div>
+
+            <div id="authStatus" class="auth-message" role="status" aria-live="polite" hidden></div>
+
+            <button id="loginBtn" type="submit">Login</button>
+        </form>
+
+        <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+    </main>
+
+    <script src="mart.js"></script>
+</body>
+</html>
